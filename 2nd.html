@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>Open Map</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="/picture/Au-logo.png">
+        <link rel="stylesheet" href="/stylesheet/2nd.css">
+
+    </head>
+    <body>
+
+        <header class="project-header">
+        <div class="header-left">
+            <img src="/picture/Au-logo.png" height="80">
+        </div>
+
+        <h1>DIGITAL INTERACTIVE MAP WITH 3D VISUALIZATION</h1>
+
+        <div class="header-right">
+            <a href="index.html" class="header-btn">HOME</a>
+            <a href="3rd.html" class="header-btn outline">ABOUT US</a>
+        </div>
+        </header>
+
+
+        <div class="main-wrapper">
+            <aside class="sidebar">
+                <section class="menu-box">
+                    <h3>Campus Facilities</h3>
+                    <ul>
+                        <li data-location="Main Map">Main Map</li>         
+                        <li data-location="Clinic">Clinic</li>
+                        <li data-location="Central Building">Central Building</li>
+                        <li data-location="Teachers Faculty">Teachers Faculty</li>   
+                        <li data-location="Principal Office">Principals Office</li>            
+                        <li data-location="Bursar">Bursar</li>
+                        <li data-location="OSA">OSA</li>
+                        <li data-location="Canteen">Canteen</li>
+                        <li data-location="Records Office">Records Office</li>
+                        <li data-location="Library">High School Library</li>
+                    </ul>
+                </section>    
+
+                <section class="menu-box">
+                    <h3>Visualization</h3>
+                    <div class="toggle-group">
+                        <label><input type="radio" name="view"> 3D Visualization</label>
+                    </div>
+                </section>
+
+                <section class="info-box">
+                    <h3>Project Info</h3>
+                    <p>This map provides real time interactive navigation and 3D modeling of the AUJRC campus structures.</p>
+                </section>
+            </aside>
+
+            <main class="map-area">
+                <canvas id="map3d"></canvas>
+            </main>
+
+            <aside class="right-sidebar">
+                <section class="details-menu-box">
+                    <h3>Location Details</h3>
+                    
+                    <img src="/picture/mainmap.png" class="img1">
+                    <div id="locationDetails">
+                        <ul>
+                            <li><strong>Name:</strong> <span id="locationName">Select a location</span></li>
+                            <li><strong>Note:</strong> <span id="locationNote">All office's are open until 8am to 5pm</span></li>
+                            <li><strong>Details:</strong> <span id="locationDetail">Click on a location from the menu to see details.</span></li>
+                            <li><strong>Description:</strong> <span id="locationDescription">Click on a location from the menu to see description.</span></li>
+                        </ul>
+                    </div>
+
+                </section>
+            </aside>
+
+        </div>
+
+        <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+        <script src="https://unpkg.com/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+        <script src="https://unpkg.com/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+        <script src="/threejs/3rd.js"></script>
+
+    </body>
+</html>
